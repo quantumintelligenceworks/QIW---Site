@@ -1,7 +1,7 @@
 // Copy this site into a local clone of hearth-qiw/site, the repo that serves hearthqiw.online.
 // Usage: node tools/sync-to-hearthqiw.mjs <path-to-hearth-qiw-site-clone>
 // Copies only the public site; keeps the target's CNAME, .nojekyll and README.md.
-// It never commits or pushes: review the diff, then commit and push yourself (Chase's OK first:
+// It never commits or pushes: review the diff, then commit and push yourself (the owner's OK first:
 // the main branch of hearth-qiw/site is the live public site).
 import { cpSync, existsSync, statSync } from 'node:fs';
 import { join, dirname } from 'node:path';

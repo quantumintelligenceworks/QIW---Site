@@ -10,9 +10,9 @@
 **Tagline:** Engineering the Future of Intelligence  
 **Site goal:** Convert cold-email prospects into discovery calls. Tier 1A services only on v1, presented publicly as three build lanes: **Website Build** (Custom Websites) · **App Build** (Web Apps & Internal Tools) · **Business Infrastructure** (Infrastructure & Integrations). The AI Automation Agent layer is internal/sales-only — it does not appear on the public site.
 
-**2026-11-08 (Chase):** this site moves to **hearthqiw.online** and gains a **Products** section, with Hearth first at `/hearth/` (approved, despite rule 4 below). Start from `HANDOFF-company-site.md`.
+**2026-11-08:** this site moves to **hearthqiw.online** and gains a **Products** section, with Hearth first at `/hearth/` (approved, despite rule 4 below). Start from `HANDOFF-company-site.md`.
 
-**2026-11-09 (Chase, ADR-028 in the Hearth repo):** the Hearth pages may name 988 as text, but nothing links to 911, 988 or any hotline (no `tel:`/`sms:`; `format-detection: telephone=no`). New Hearth logo: follow `HEARTH-LOGO-RETROFIT.md`. Colours: **IU red `#990000` for Hearth pages, Cardinal `#C41E3A` for QIW pages** (Chase, 2026-11-09).
+**2026-11-09 (ADR-028 in the Hearth repo):** the Hearth pages may name 988 as text, but nothing links to 911, 988 or any hotline (no `tel:`/`sms:`; `format-detection: telephone=no`). New Hearth logo: follow `HEARTH-LOGO-RETROFIT.md`. Colours: **IU red `#990000` for Hearth pages, Cardinal `#C41E3A` for QIW pages** (2026-11-09).
 
 ---
 
@@ -30,7 +30,7 @@
 
 ## Non-Negotiable Rules
 
-1. **Brand palette** — Heraldic Green `#143D28` (primary brand), Deep Forest `#0D2417` (dark hero/section backgrounds), Cardinal Red `#C41E3A` (accent/CTA, buttons, links; Chase 2026-11-09), Crest Red `#C01F2E` (logo artwork only), Ink Black `#141414` (card surfaces), Quantum Black `#0A0A0A` (base background). Neutrals: Sage Mist `#E7EDE9`, fog `#C8C8C8`. No other colors.
+1. **Brand palette** — Heraldic Green `#143D28` (primary brand), Deep Forest `#0D2417` (dark hero/section backgrounds), Cardinal Red `#C41E3A` (accent/CTA, buttons, links; 2026-11-09), Crest Red `#C01F2E` (logo artwork only), Ink Black `#141414` (card surfaces), Quantum Black `#0A0A0A` (base background). Neutrals: Sage Mist `#E7EDE9`, fog `#C8C8C8`. No other colors.
 2. **Cinzel** (display/headings, weights 500–700) + **Inter** (body/UI, weights 400–700). Both loaded from Google Fonts CDN. No Space Grotesk or IBM Plex Sans.
 3. **Never name the founders** on any public-facing page.
 4. **Tier 1A services only** on v1, shown publicly as Website Build / App Build / Business Infrastructure. No AI service copy on the public site. No testimonials, no pricing, no analytics section.
