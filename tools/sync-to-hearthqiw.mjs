@@ -15,7 +15,7 @@ if (!target || !existsSync(join(target, 'CNAME'))) {
 }
 const PUBLIC = [
   'index.html', 'services.html', 'contact.html', '404.html', 'robots.txt', 'sitemap.xml',
-  'assets', 'styles', 'hearth', 'cstom', 'privacy', 'terms', 'support',
+  'assets', 'styles', 'hearth', 'privacy', 'terms', 'support',
 ];
 for (const p of PUBLIC) {
   const from = join(SITE, p);
